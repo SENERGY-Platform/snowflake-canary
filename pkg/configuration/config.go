@@ -86,6 +86,10 @@ type Config struct {
 	CertExpTime      string `json:"cert_exp_time"`
 	CertRenewBefore  string `json:"cert_renew_before"`
 
+	//WaitForClusterRouting is waited before the service starts, so that cluster routing and DNS can settle;
+	//a duration string like "5s". Empty or "-" starts at once.
+	WaitForClusterRouting string `json:"wait_for_cluster_routing"`
+
 	LogLevel string       `json:"log_level"`
 	logger   *slog.Logger `json:"-"`
 }

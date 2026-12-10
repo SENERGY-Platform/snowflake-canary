@@ -1,4 +1,5 @@
 {
+    "wait_for_cluster_routing": "",
     "server_port": "8080",
 
     "guarantee_change_after": "5s",
